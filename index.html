@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kevin Evi Onyoh</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="https://img.icons8.com/color/96/000000/portfolio.png">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">Kevin</a>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li class="theme-toggle-container">
+                    <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">
+                        <i class="fas fa-moon"></i>
+                        <i class="fas fa-sun"></i>
+                    </button>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h4 class="hero-subtitle">Hello, I'm</h4>
+                <h1 class="hero-title">Kevin Onyoh</h1>
+                <h2 class="hero-role">Backend Developer</h2>
+                <p class="hero-description">
+					Experienced in building scalable APIs and backend systems using Node.js, TypeScript, NestJS, and Spring Boot, with a strong focus on clean architecture, performance, and real-world problem solving.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#portfolio" class="btn btn-primary">View My Work</a>
+                    <a href="#experience" class="btn btn-secondary">My Experience</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="image-wrapper">
+                    <img src="./assets/kevin.jpeg" alt="Alex Morgan">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About Me</h2>
+                <p class="section-subtitle">Get to know me better</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>I'm a passionate developer with 5+ years of experience</h3>
+                    <p>
+						I'm a computer science graduate with a strong interest in backend engineering and system design. Detail-oriented and adaptable, with a solid understanding of how reliable and scalable systems are built.
+                    </p>
+                    <p>
+                       I'm passionate about continuous learning and problem-solving, with a strong focus on writing well-structured, maintainable solutions and contributing meaningfully to collaborative teams.
+                    </p>
+                    <div class="about-info">
+                        <div class="info-item">
+                            <span class="info-label">Name:</span>
+                            <span class="info-value">Kevin Evi Onyoh</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Email:</span>
+                            <span class="info-value">evionyoh@yahoo.com</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Location:</span>
+                            <span class="info-value">Lagos / Delta / Remote</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Availability:</span>
+                            <span class="info-value">Open to work</span>
+                        </div>
+                    </div>
+                    <a href="https://drive.google.com/file/d/1Eu02JknGRmccUocYEMoBrsCgtQKTlbH9/view?usp=sharing" class="btn btn-primary">
+                        <i class="fas fa-download"></i> Download CV
+                    </a>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <h3>5+</h3>
+                        <p>Years Experience</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>99.9%</h3>
+                        <p>Happy Clients</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">My Skills</h2>
+                <p class="section-subtitle">Technologies and tools I work with</p>
+            </div>
+            <div class="skills-categories">
+                <!-- Languages -->
+                <div class="skills-category">
+                    <div class="category-header">
+                        <div class="category-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <div class="category-title">
+                            <h3>Programming Languages</h3>
+                            <p>Core languages I use for development</p>
+                        </div>
+                    </div>
+                    <div class="skills-list">
+                        <div class="skill-tag">
+                            <i class="fab fa-js-square"></i>
+                            <span>JavaScript</span>
+                        </div>
+                        <div class="skill-tag">
+                            <i class="fab fa-python"></i>
+                            <span>Python</span>
+                        </div>
+                        <div class="skill-tag">
+                            <i class="fas fa-code"></i>
+                            <span>TypeScript</span>
+                        </div>
+                        <div class="skill-tag">
+                            <i class="fab fa-java"></i>
+                            <span>Java</span>
+                        </div>
+                        <div class="skill-tag">
+                            <i class="fab fa-html5"></i>
+                            <span>HTML5</span>
+                        </div>
+                        <div class="skill-tag">
+                            <i class="fab fa-css3-alt"></i>
+                            <span>CSS3</span>
+                        </div>
+                        <div class="skill-tag">
+                            <i class="fas fa-database"></i>
+                            <span>SQL</span>
+                        </div>
+						<div class="skill-tag">
+                            <i class="fab fa-php"></i>
+                            <span>PHP</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Frameworks & Libraries -->
+                <div class="skills-category">
+                    <div class="category-header">
+                        <div class="category-icon">
+                            <i class="fas fa-cubes"></i>
+                        </div>
+                        <div class="category-title">
+                            <h3>Frameworks & Libraries</h3>
+                            <p>Development frameworks I'm proficient with</p>
+                        </div>
+                    </div>
+                    <div class="skills-list">
+                        <div class="skill-tag">
+                            <i class="fab fa-node-js"></i>
+                            <span>Node.js</span>
+                        </div>
+						<div class="skill-tag">
+                            <i class="fab fa-node-js"></i>
+                            <span>Nest.js</span>
+                        </div>
+						<div class="skill-tag">
+                            <i class="fab fa-java"></i>
+                            <span>spring boot</span>
+                        </div>
+                        <div class="skill-tag">
+                            <i class="fab fa-laravel"></i>
+                            <span>Laravel</span>
+                        </div>
+                        <div class="skill-tag">
+                            <i class="fas fa-bolt"></i>
+                            <span>Express.js</span>
+                        </div>
+                        <div class="skill-tag">
+                            <i class="fab fa-bootstrap"></i>
+                            <span>Bootstrap</span>
+                        </div>
+                        <div class="skill-tag">
+                            <i class="fas fa-layer-group"></i>
+                            <span>Tailwind CSS</span>
+                        </div>
+                        <div class="skill-tag">
+                            <i class="fas fa-database"></i>
+                            <span>Mongoose</span>
+                        </div>
+                        <div class="skill-tag">
+                            <i class="fas fa-fire"></i>
+                            <span>Firebase</span>
+                        </div>
+						<div class="skill-tag">
+                            <i class="fab fa-react"></i>
+                            <span>React</span>
+                        </div>
+                        <div class="skill-tag">
+                            <i class="fab fa-vuejs"></i>
+                            <span>Vue.js</span>
+                        </div>
+                        <div class="skill-tag">
+                            <i class="fab fa-angular"></i>
+                            <span>Angular</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tools & Platforms -->
+                <div class="skills-category">
+                    <div class="category-header">
+                        <div class="category-icon">
+                            <i class="fas fa-tools"></i>
+                        </div>
+                        <div class="category-title">
+                            <h3>Tools & Platforms</h3>
+                            <p>Development tools and platforms I use</p>
+                        </div>
+                    </div>
+                    <div class="skills-list">
+                        <div class="skill-tag">
+                            <i class="fab fa-git-alt"></i>
+                            <span>Git</span>
+                        </div>
+                        <div class="skill-tag">
+                            <i class="fab fa-github"></i>
+                            <span>GitHub</span>
+                        </div>
+                        <div class="skill-tag">
+                            <i class="fab fa-docker"></i>
+                            <span>Docker</span>
+                        </div>
+                        <div class="skill-tag">
+                            <i class="fab fa-figma"></i>
+                            <span>Figma</span>
+                        </div>
+                        <div class="skill-tag">
+                            <i class="fas fa-terminal"></i>
+                            <span>VS Code</span>
+                        </div>
+                        <div class="skill-tag">
+                            <i class="fas fa-server"></i>
+                            <span>Postman</span>
+                        </div>
+                        <div class="skill-tag">
+                            <i class="fas fa-chart-line"></i>
+                            <span>Jira</span>
+                        </div>
+						<div class="skill-tag">
+                            <i class="fab fa-linux"></i>
+                            <span>linux</span>
+                        </div>
+                        <div class="skill-tag">
+                            <i class="fas fa-code-branch"></i>
+                            <span>RabbitMQ</span>
+                        </div>
+						<div class="skill-tag">
+                            <i class="fas fa-server"></i>
+                            <span>VPS</span>
+                        </div>
+						<div class="skill-tag">
+                            <i class="fab fa-aws"></i>
+                            <span>AWS</span>
+                        </div>
+						<div class="skill-tag">
+                            <i class="fab fa-google"></i>
+                            <span>Google Cloud</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Databases -->
+                <div class="skills-category">
+                    <div class="category-header">
+                        <div class="category-icon">
+                            <i class="fas fa-database"></i>
+                        </div>
+                        <div class="category-title">
+                            <h3>Databases</h3>
+                            <p>Database systems I work with</p>
+                        </div>
+                    </div>
+                    <div class="skills-list">
+                        <div class="skill-tag">
+                            <i class="fas fa-database"></i>
+                            <span>MySQL</span>
+                        </div>
+                        <div class="skill-tag">
+                            <i class="fas fa-database"></i>
+                            <span>MongoDB</span>
+                        </div>
+                        <div class="skill-tag">
+                            <i class="fas fa-database"></i>
+                            <span>PostgreSQL</span>
+                        </div>
+                        <div class="skill-tag">
+                            <i class="fas fa-database"></i>
+                            <span>Redis</span>
+                        </div>
+                        <div class="skill-tag">
+                            <i class="fas fa-cloud"></i>
+                            <span>Firestore</span>
+                        </div>
+                        <div class="skill-tag">
+                            <i class="fas fa-database"></i>
+                            <span>SQLite</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Work Experience</h2>
+                <p class="section-subtitle">My professional journey</p>
+            </div>
+            <div class="experience-container">
+                <!-- Experience Timeline -->
+                <div class="experience-timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-date">
+                            <span class="date">April 2025 - Present</span>
+                        </div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <h3>Backend Developer</h3>
+                                <span class="company">Stone Technologies</span>
+                                <span class="location"><i class="fas fa-map-marker-alt"></i> Remote</span>
+                            </div>
+                            <div class="timeline-body">
+                                <p>Developed and maintained a course-selling platform and a web application for travel visa document preparation, working closely with cross-functional teams to design, build, and deliver scalable, reliable, and high-quality software solutions tailored to client needs.</p>
+                                <ul class="responsibilities">
+                                    <li><i class="fas fa-check-circle"></i> Developing a scalable backend system for a digital platform that enables course creators to upload, manage,
+                                        and sell educational content.</li>
+                                        <li><i class="fas fa-check-circle"></i>  Developed and maintained a robust backend system to handle user management, visa application workflows, and payment processing. </li>
+                                    <li><i class="fas fa-check-circle"></i> Collaborated closely with frontend developers to design and implement backend APIs, data flows, and business logic that supported seamless integration and intuitive user experiences.</li>
+                                    <li><i class="fas fa-check-circle"></i> Optimized database queries and caching strategies, improving average API response time by 35% and enhancing overall system performance.</li>
+                                    <li><i class="fas fa-check-circle"></i> Optimized server performance in Linux-based environments, reducing API response times by up to 30%</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-date">
+                            <span class="date">April 2022 – February 2025</span>
+                        </div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <h3>Backend Developer Intern</h3>
+                                <span class="company">— EVERY AAP</span>
+                                <span class="location"><i class="fas fa-map-marker-alt"></i> Remote</span>
+                            </div>
+                            <div class="timeline-body">
+                                <p>Developed and maintained a backend system for academic thesis evaluation and secure document storage, collaborating with cross-functional teams to design, build, and deliver scalable, reliable, and high-quality software solutions tailored to academic needs.</p>
+                                <ul class="responsibilities">
+                                    <li><i class="fas fa-check-circle"></i> Collaborated closely with frontend developers to integrate user-facing components with efficient, secure backend services</li>
+                                    <li><i class="fas fa-check-circle"></i> Developed and maintained clean, scalable, and production-ready server-side code using Node.js framework</li>
+                                    <li><i class="fas fa-check-circle"></i> Built and optimized backend systems using Node.js, PostgreSQL, and Redis for core MVP features including user authentication, thesis submission workflows, team dashboards, and content publishing</li>
+                                    <li><i class="fas fa-check-circle"></i> Engineered a scalable peer review system for evaluating academic submissions</li>                                    
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-date">
+                            <span class="date">April 2022 – June 2024</span>
+                        </div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <h3>Backend Developer Intern</h3>
+                                <span class="company">Olumycosoft</span>
+                                <span class="location"><i class="fas fa-map-marker-alt"></i> Remote, Lagos</span>
+                            </div>
+                            <div class="timeline-body">
+                                <p>Developed and maintained backend systems for various projects during my internship, collaborating with cross-functional teams to design, build, and deliver scalable, reliable, and high-quality software solutions tailored to project requirements.</p>
+                                <ul class="responsibilities">
+                                    <li><i class="fas fa-check-circle"></i> Designed and maintained scalable RESTful APIs using Node.js and NestJS, powering core product features for high reliability</li>
+                                    <li><i class="fas fa-check-circle"></i> Implemented microservices architecture, improving modularity and team collaboration across services</li>
+                                    <li><i class="fas fa-check-circle"></i> Integrated PostgreSQL and MongoDB databases, focusing on efficient data modeling, indexing, and query optimization</li>
+                                    <li><i class="fas fa-check-circle"></i> Utilized Redis caching to enhance API response times and reduce server load</li>
+                                    <li><i class="fas fa-check-circle"></i> Collaborated cross-functionally with UI/UX designers, frontend developers, and project managers to deliver well-integrated solutions</li>
+                                    <li><i class="fas fa-check-circle"></i> Documented API endpoints to improve team onboarding and knowledge sharing</li>
+                                    <li><i class="fas fa-check-circle"></i> Used Git and GitHub for version control with regular pull requests and peer code reviews</li>                                    
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Education -->
+                <div class="education-section">
+                    <h3 class="education-title">Education</h3>
+                    <div class="education-cards">
+                        <div class="education-card">
+                            <div class="education-icon">
+                                <i class="fas fa-graduation-cap"></i>
+                            </div>
+                            <div class="education-content">
+                                <h4>Bachelor of Science in Computer Science</h4>
+                                <p class="institution">Federal University Of Petroleum Resources, Effurun</p>
+                                <p class="duration">2018 - 2024</p>
+                                <p class="description">Majored in core computer science areas including algorithms, data structures, databases, software engineering, and systems design.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Certifications -->
+                    <!-- <div class="certifications">
+                        <h3 class="certifications-title">Certifications</h3>
+                        <div class="certification-tags">
+                            <span class="certification-tag">AWS Certified Developer</span>
+                            <span class="certification-tag">Google Professional Cloud Developer</span>
+                            <span class="certification-tag">React Developer Certification</span>
+                            <span class="certification-tag">Scrum Master Certified</span>
+                            <span class="certification-tag">Microsoft Azure Fundamentals</span>
+                        </div>
+                    </div> -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">My Portfolio</h2>
+                <p class="section-subtitle">Some of my recent projects</p>
+            </div>
+            <!-- <div class="portfolio-filter">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="web">Web Design</button>
+                <button class="filter-btn" data-filter="app">Web App</button>
+                <button class="filter-btn" data-filter="mobile">Mobile</button>
+            </div> -->
+            <div class="portfolio-grid">
+                <div class="portfolio-item" data-category="web">
+                    <div class="portfolio-img">
+                        <img src="./assets/visarocraft.png" alt="visarocraft">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-info">
+                                <h4>visarocraft Web App</h4>
+                                <p>web application for travel visa document preparation</p>
+                                <a href="https://visarocraft.com/" class="portfolio-link">View Project</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="app">
+                    <div class="portfolio-img">
+                        <img src="./assets/sgt.png" alt="sgt">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-info">
+                                <h4>SGT web App</h4>
+                                <p>course-selling platform</p>
+                                <a href="https://sgt.com.ng/" class="portfolio-link">View Project</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="mobile">
+                    <div class="portfolio-img">
+                        <img src="./assets/IdataRoom.png" alt="idataroom">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-info">
+                                <h4>IdataRoom web App</h4>
+                                <p>Document storage Platform</p>
+                                <a href="https://idataroom.com/" class="portfolio-link">View Project</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="web">
+                    <div class="portfolio-img">
+                        <img src="./assets/secureWorker.png" alt="secureWorker">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-info">
+                                <h4>secureWorker App</h4>
+                                <p>workers coordinate tracking system</p>
+                                <a href="https://www.secureworker.com/" class="portfolio-link">View Project</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="web">
+                    <div class="portfolio-img">
+                        <img src="./assets/nownowdispatch.png" alt="secureWorker">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-info">
+                                <h4>NowNowDispatch App</h4>
+                                <p>Dispatch delivery system</p>
+                                <a href="https://nownowdispatch.com/" class="portfolio-link">View Project</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Contact Me</h2>
+                <p class="section-subtitle">Let's work together!</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Location</h4>
+                            <p>Lagos, Nigeria</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Email</h4>
+                            <p>evionyoh@yahoo.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Phone</h4>
+                            <p>+2347056163909</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" placeholder="Subject" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <a href="#" class="logo">Kevin</a>
+                    <p>Building digital experiences that make a difference.</p>
+                </div>
+                <div class="social-links">
+                    <a href="https://github.com/kevinonyoh/"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/kevin-onyoh"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Kevin Onyoh. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#home" class="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
